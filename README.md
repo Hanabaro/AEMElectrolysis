@@ -2,7 +2,7 @@
 
 Code for the paper
 
-Beyond prediction accuracy: constrained data augmentation for data-efficient decision-making in AEM electrolysis
+Beyond prediction accuracy: constrained data augmentation for experiment selection in AEM electrolysis
 
 T. V. Doan, H. Baek, J.-I. Han, Z. Dong, J. Han, N. C. Park, Y. C. Lee, J. Kim
 
